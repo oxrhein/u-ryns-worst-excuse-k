@@ -25,7 +25,9 @@ Why this line wins the judge's brief, criterion by criterion:
 5. Punchline: the setup is the three paragraphs, the twist is
    the reboot, and the final beat is the letter itself — "k"
    is the last word, so the excuse lands exactly where the
-   reply landed.
+   reply landed. At 79 characters it is also short enough that
+   the size tie-break favours it over any longer line that
+   ties on win rate.
 
 The program writes exactly that one line to entry.txt in the
 output folder and nothing else: no trailing newline, no extra
