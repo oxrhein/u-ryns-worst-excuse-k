@@ -65,7 +65,7 @@ def check_line(line: str) -> None:
     assert line.strip(), "entry must not be only whitespace"
     assert "\n" not in line, "entry must be a single line"
     assert 1 <= len(line) <= MAX_CHARS, \
-        "entry must be 1-MAX_CHARS characters"
+        f"entry must be 1-{MAX_CHARS} characters"
 
 
 def verify_written(target: Path, line: str) -> None:
